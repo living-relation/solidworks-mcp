@@ -46,3 +46,11 @@ release/
 # Python
 __pycache__/
 *.pyc
+
+# workstation-core: branch checklist
+TASK.md
+
+# workstation-core: track agent rules, ignore the rest of .claude
+!.claude/
+.claude/*
+!.claude/rules/
