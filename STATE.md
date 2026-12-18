@@ -2,10 +2,10 @@
 Repo: solidworks-mcp
 Branch: main
 Last_Verified_SHA: none
-Updated: 2026-12-07 -- Claude (remote session)
+Updated: 2026-12-18 -- Claude (state-fresh CI check added)
 
 ## Current Goal
-- Objective: M1, prove the C# engine builds and passes its tests on SOLIDWORKS 2026
+- Objective: M1, prove the C# engine builds and passes its tests on SOLIDWORKS 2026. The state-fresh CI check fails a code PR that leaves this STATE.md unchanged (label no-state-change skips it).
 - Spec_Ref: SPEC.md M1
 
 ## Active Blocker
